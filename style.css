@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+#hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.contenedor-hero {
+    max-width: 800px;
+}
+
+.titulo-principal {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    opacity: 0;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    opacity: 0;
+}
+
+.imagen-hero {
+    opacity: 0;
+}
+
+.placeholder-imagen {
+    font-size: 8rem;
+    margin: 30px 0;
+}
+
+#caracteristicas {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.contenedor-caracteristicas {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: #667eea;
+    opacity: 0;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.icono {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.tarjeta p {
+    color: #666;
+}
+
+#llamada-accion {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    text-align: center;
+}
+
+.contenedor-cta {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.titulo-cta {
+    color: white;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    opacity: 0;
+}
+
+.boton-cta {
+    background-color: white;
+    color: #667eea;
+    border: none;
+    padding: 18px 50px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s;
+}
+
+.boton-cta:hover {
+    background-color: #764ba2;
+    color: white;
+    transform: scale(1.05);
+}
+
+#pie-pagina {
+    background-color: #2d3748;
+    color: white;
+    padding: 60px 20px 20px;
+    opacity: 0;
+}
+
+.contenedor-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.columna-footer h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.columna-footer h4 {
+    color: #a0aec0;
+    margin-bottom: 15px;
+}
+
+.columna-footer p {
+    margin-bottom: 10px;
+    color: #cbd5e0;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #4a5568;
+    color: #a0aec0;
+}
+
+@media (max-width: 360px) {
+    #titulo {
+        font-size: 2rem;
+    }
+
+    #subtitulo {
+        font-size: 1rem;
+    }
+
+    #imagen-hero {
+        font-size: 5rem;
+    }
+
+    #titulo-caracteristicas {
+        font-size: 1.8rem;
+    }
+
+    #contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    #texto-cta {
+        font-size: 1.5rem;
+    }
+
+    #boton-contacto {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 720px) {
+    #titulo {
+        font-size: 2.5rem;
+    }
+
+    #subtitulo {
+        font-size: 1.2rem;
+    }
+
+    #imagen-hero {
+        font-size: 6rem;
+    }
+
+    #titulo-caracteristicas {
+        font-size: 2rem;
+    }
+
+    #contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    #texto-cta {
+        font-size: 1.8rem;
+    }
+
+    #boton-contacto {
+        padding: 15px 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    #titulo {
+        font-size: 3rem;
+    }
+
+    #subtitulo {
+        font-size: 1.3rem;
+    }
+
+    #imagen-hero {
+        font-size: 7rem;
+    }
+
+    #titulo-caracteristicas {
+        font-size: 2.2rem;
+    }
+
+    #contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #texto-cta {
+        font-size: 2rem;
+    }
+
+    #boton-contacto {
+        padding: 16px 45px;
+        font-size: 1.1rem;
+    }
+}
